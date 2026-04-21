@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Formulario de registro innovador con diseño en colores pasteles, optimizado para SEO y accesibilidad." />
+    <meta name="robots" content="index, follow" />
+    <title>Registro Innovador | Diseño Pastel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 3rem 1rem;
+        }
+
+        main {
+            width: 100%;
+            max-width: 520px;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #1e293b;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            color: #64748b;
+            font-size: 1rem;
+        }
+
+        section.card {
+            background: #ffffff;
+            padding: 2.5rem;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.04);
+            border: 1px solid #e2e8f0;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #475569;
+            margin-left: 0.2rem;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .input-wrapper i {
+            position: absolute;
+            left: 1.1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #94a3b8;
+            font-size: 0.9rem;
+            pointer-events: none;
+        }
+
+        input {
+            width: 100%;
+            padding: 0.85rem 1rem 0.85rem 2.8rem;
+            border: 1.5px solid #f1f5f9;
+            background: #f8fafc;
+            border-radius: 14px;
+            font-size: 0.9rem;
+            color: #1e293b;
+            transition: all 0.25s ease;
+            font-family: inherit;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #e2e8f0;
+            background: #ffffff;
+            box-shadow: 0 0 0 4px rgba(226, 232, 240, 0.4);
+        }
+
+        input::placeholder {
+            color: #cbd5e1;
+        }
+
+        button {
+            margin-top: 0.5rem;
+            padding: 1.1rem;
+            background-color: #fce7f3;
+            color: #be185d;
+            border: none;
+            border-radius: 14px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #fbcfe8;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(190, 24, 93, 0.1);
+        }
+
+        .info-section {
+            margin-top: 1rem;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 20px;
+            padding: 1.5rem;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .info-section h2 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #64748b;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            font-size: 0.8rem;
+        }
+
+        .info-item {
+            background: white;
+            padding: 0.75rem;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .info-item strong {
+            display: block;
+            color: #334155;
+            margin-bottom: 0.2rem;
+        }
+
+        .info-item span {
+            color: #64748b;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <header>
+            <h1>Crea tu Cuenta</h1>
+            <p>Únete a nuestra comunidad hoy mismo.</p>
+        </header>
+
+        <section class="card">
+            <form id="registro" action="#" method="post" novalidate>
+
+                <div class="field">
+                    <label for="username">Nombre de usuario</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="username" name="username" placeholder="Nombre completo" required>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="useremail">Correo electrónico</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="useremail" name="useremail" placeholder="email@ejemplo.com" required>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="usernumber">Teléfono o código</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-phone"></i>
+                        <input type="number" id="usernumber" name="usernumber" placeholder="Sólo números">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="userdate">Fecha de inicio</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-calendar-alt"></i>
+                        <input type="date" id="userdate" name="userdate">
+                    </div>
+                </div>
+
+                <button type="submit">Empezar ahora</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+
+</html>
